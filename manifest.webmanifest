@@ -1,0 +1,9 @@
+{
+  "name": "บันทึกงานขับรถ",
+  "short_name": "บันทึกงาน",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f5fb",
+  "theme_color": "#625cf0",
+  "lang": "th"
+}
