@@ -1,23 +1,31 @@
 {
+  "id": "./",
   "name": "บันทึกงานขับรถ",
   "short_name": "บันทึกงาน",
+  "description": "สมุดบันทึกการทำงานและรายได้",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
   "background_color": "#f4f5fb",
   "theme_color": "#625cf0",
   "lang": "th",
   "orientation": "portrait",
   "icons": [
     {
-      "src": "./icons/icon-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "./icons/icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
