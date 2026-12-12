@@ -1,13 +1,17 @@
 {
   "id": "./",
-  "name": "บัญชีของฉัน - รายรับรายจ่าย",
-  "short_name": "บัญชีของฉัน",
-  "description": "แอปบันทึกรายรับรายจ่ายประจำวัน",
+  "name": "บันทึกงานขับรถ",
+  "short_name": "บันทึกงาน",
+  "description": "สมุดบันทึกการทำงานและรายได้",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f6f6fb",
-  "theme_color": "#7667d8",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "background_color": "#f4f5fb",
+  "theme_color": "#625cf0",
   "lang": "th",
   "orientation": "portrait",
   "icons": [
